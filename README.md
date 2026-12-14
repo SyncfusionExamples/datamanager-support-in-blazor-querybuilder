@@ -4,7 +4,7 @@
 
 This sample demonstrates how to integrate the Syncfusion [Blazor Query Builder](https://www.syncfusion.com/blazor-components/blazor-query-builder) with a DataManager-based data source and display the filtered results. The application allows users to build query conditions visually and applies those rules to the underlying data before rendering the results. This approach helps developers implement advanced filtering experiences without requiring users to manually write query expressions.
  
-The sample is built as a Blazor Server application and showcases the interaction between Query Builder-generated rules and data processing logic within the application.
+The sample is built as a Blazor Web App with interactive server rendering and showcases the interaction between Query Builder-generated rules and data processing logic within the application.
 
 ## Key Features
 
@@ -37,10 +37,9 @@ The sample is built as a Blazor Server application and showcases the interaction
 1. Clone or download the repository.
 2. Open the repository folder in Visual Studio Code.
 3. Open the integrated terminal.
-4. Navigate to the project directory and restore packages:
+4. Restore packages from the repository root:
 
 ```bash
-cd QueryBuilderSample
 dotnet restore
 ```
 
