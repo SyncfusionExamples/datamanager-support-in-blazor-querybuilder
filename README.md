@@ -14,12 +14,12 @@ The sample is built as a Blazor Web App with interactive server rendering and sh
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
+- Visual Studio 2026 or Visual Studio Code
 - .NET SDK compatible with the project's target framework
 
 ## How to Run the Project
 
-**Visual Studio 2022**
+**Visual Studio 2026**
 
 1. Clone or download the repository.
 2. Open the verified solution file:
